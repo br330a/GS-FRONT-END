@@ -187,6 +187,63 @@ li:hover{
     font-size:1.2rem;
 }
 
+.problema-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(300px,1fr));
+
+    gap:25px;
+
+    margin-top:40px;
+
+    margin-bottom:40px;
+}
+
+.problema-card{
+
+    background:var(--card);
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    transition:0.3s;
+}
+
+.problema-card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:var(--verde);
+}
+
+.problema-card img{
+
+    width:100%;
+
+    height:250px;
+
+    object-fit:cover;
+
+    margin:0;
+
+    border-radius:0;
+
+    box-shadow:none;
+}
+
+.problema-card h3{
+
+    padding:20px;
+
+    color:var(--verde);
+}
+
+
 #problema,
 #tecnologia,
 #objetivos,
