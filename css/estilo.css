@@ -1,13 +1,171 @@
 :root{
 
     --verde:#00ffae;
+    --verde-hover:#00d894;
 
     --azul:#00c3ff;
 
     --preto:#030712;
+    --preto-secundario:#07111f;
 
     --branco:#ffffff;
 
     --cinza:#cbd5e1;
 
+    --card:#111827; 
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+
+    background: linear-gradient(
+        to bottom,
+        var(--preto),
+        var(--preto-secundario)
+    );
+
+    color: var(--branco);
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(3,7,18, 0.95);
+    backdrop-filter:blur(10px);
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    border-bottom:1px solid rgba(255,255,255,0.08);
+}
+
+header h1 {
+    color: var(--verde);
+    font-size: 2rem;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--branco);
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--verde);
+}
+
+main {
+    width: 100%;
+}
+
+section{
+    padding:80px 8%;
+    text-align:center;
+}
+
+section h2{
+    font-size:2.4rem;
+    margin-bottom:25px;
+
+    color:var(--verde);
+}
+
+section p{
+    max-width:900px;
+    margin:0 auto 25px auto;
+    line-height:1.8;
+}
+
+img{
+    width:100%;
+    max-width:700px;
+
+    border-radius:20px;
+    margin-top:20px;
+
+    box-shadow:
+    0 0 25px rgba(0,255,174,0.15);
+}
+
+ul{
+    list-style:none;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+
+    gap:20px;
+    margin-top:25px;
+}
+
+li{
+    background:var(--card);
+    padding:18px 25px;
+
+    border-radius:12px;
+    border:1px solid rgba(255,255,255,0.08);
+
+    transition:0.3s;
+}
+
+li:hover{
+    transform:translateY(-5px);
+
+    border-color:var(--verde);
+}
+
+#inicio{
+    min-height:90vh;
+    display:flex;
+
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+#inicio h2{
+    font-size:3.5rem;
+    max-width:900px;
+}
+
+#inicio p{
+    font-size:1.2rem;
+}
+
+#problema,
+#tecnologia,
+#objetivos,
+#publico,
+#beneficios,
+#aplicacao,
+#integrantes{
+
+    border-top:1px solid rgba(255,255,255,0.05);
+}
+
+#integrantes li{
+    min-width:280px;
+}
+
+footer{
+    text-align:center;
+    padding:40px;
+    border-top:1px solid rgba(255,255,255,0.05);
 }
