@@ -6,6 +6,14 @@ EcoSafe é uma solução desenvolvida para a Global Solution FIAP 2026.
 
 O projeto utiliza tecnologias espaciais, inteligência artificial e monitoramento ambiental para auxiliar na prevenção de desastres naturais como enchentes, queimadas, secas e deslizamentos.
 
+## Acesso ao Projeto
+
+🔗 Deploy Online:
+[https://br330a.github.io/GS-FRONT-END/](https://br330a.github.io/GS-FRONT-END/)
+
+🔗 Repositório:
+[https://github.com/br330a/GS-FRONT-END.git](https://github.com/br330a/GS-FRONT-END.git)
+
 ## Objetivo
 
 Fornecer informações antecipadas sobre possíveis riscos ambientais, permitindo respostas mais rápidas e eficientes por parte da população e dos órgãos responsáveis.
