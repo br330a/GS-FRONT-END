@@ -26,7 +26,7 @@ GS-FRONT-END/
 │   └── icons/
 │
 ├── css/
-│   └── style.css
+│   └── estilo.css
 │
 ├── index.html
 ├── integrantes.txt
